@@ -50,12 +50,12 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "@types/node": "^26.6.2",
-    "@openai/agents": "^0.18.0"
+    "typescript": "^7.1.2",
+    "@types/node": "^26.6.12",
+    "@openai/agents": "^0.25.0"
   },
   "peerDependencies": {
-    "@openai/agents": "^0.18.0"
+    "@openai/agents": "^0.25.0"
   },
   "peerDependenciesMeta": {
     "@openai/agents": {
